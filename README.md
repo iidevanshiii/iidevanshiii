@@ -1,6 +1,6 @@
 ## Hi there! 👋 I’m Devanshi Sharma
 
-<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="500">
+<img src="https://user-images.githubusercontent.com/74038190/216656948-3d5f40a3-5f1b-4f0c-b1d1-7f39f1a4b2f0.gif" width="500">
 
 I am a Business Analytics postgraduate with hands-on experience in data analysis, analytics-driven decision making, and insight generation across HR and marketing domains.  
 I enjoy working at the intersection of data, strategy, and storytelling, transforming raw data into meaningful insights that support business outcomes.
@@ -35,4 +35,10 @@ I enjoy working at the intersection of data, strategy, and storytelling, transfo
 ![Tableau](https://img.shields.io/badge/-Tableau-05122A?style=flat)
 ![Databricks](https://img.shields.io/badge/-Databricks-05122A?style=flat)
 ![PySpark](https://img.shields.io/badge/-PySpark-05122A?style=flat)
-![Excel](https://img.shields.io/badge/-Excel-05122A?style)
+![Excel](https://img.shields.io/badge/-Excel-05122A?style=flat)
+![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)
+
+**AI & NLP**  
+![NLP](https://img.shields.io/badge/-NLP-05122A?style=flat)
+![LLMs](https://img.shields.io/badge/-LLMs-05122A?style=flat)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow)
