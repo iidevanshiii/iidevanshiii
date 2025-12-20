@@ -1,6 +1,6 @@
 ## Hi there! 👋 I’m Devanshi Sharma
 
-<img src=["https://tenor.com/bfPfu.gif" width="500">
+<img src="https://tenor.com/bfPfu.gif" width="500">
 
 
 I am a Business Analytics postgraduate with hands-on experience in data analysis, analytics-driven decision making, and insight generation across HR and marketing domains.  
