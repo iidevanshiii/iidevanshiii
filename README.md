@@ -1,6 +1,6 @@
 ## Hi there! 👋 I’m Devanshi Sharma
 
-<img src="https://user-images.githubusercontent.com/74038190/216656948-3d5f40a3-5f1b-4f0c-b1d1-7f39f1a4b2f0.gif" width="500"/>
+<img src="https://tenor.com/view/coding-typing-pc-laptop-power-gif-21599707" width="500"/>
 <img width="605" height="599" alt="image" src="https://github.com/user-attachments/assets/aa86e707-f85b-4b68-ad03-3528fa1f1e67" />
 
 
