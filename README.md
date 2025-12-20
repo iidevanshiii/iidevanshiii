@@ -1,6 +1,6 @@
 ## Hi there! 👋 I’m Devanshi Sharma
 
-<img width="605" height="599" alt="image" src="https://github.com/user-attachments/assets/aa86e707-f85b-4b68-ad03-3528fa1f1e67" />
+<img width="350" height="300" alt="image" src="https://github.com/user-attachments/assets/aa86e707-f85b-4b68-ad03-3528fa1f1e67" />
 
 
 
