@@ -1,6 +1,6 @@
 ## Hi there! 👋 I’m Devanshi Sharma
 
-<img src="https://user-images.githubusercontent.com/74038190/216656948-3d5f40a3-5f1b-4f0c-b1d1-7f39f1a4b2f0.gif" width="500">
+<img src="https://user-images.githubusercontent.com/74038190/216656025-4f8d2d4f-4b88-4f41-9ed5-4caa3e7e9c0b.gif" width="500">
 
 I am a Business Analytics postgraduate with hands-on experience in data analysis, analytics-driven decision making, and insight generation across HR and marketing domains.  
 I enjoy working at the intersection of data, strategy, and storytelling, transforming raw data into meaningful insights that support business outcomes.
