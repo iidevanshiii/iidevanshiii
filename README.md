@@ -17,7 +17,7 @@ I enjoy working at the intersection of data, strategy, and storytelling, turning
 </td>
 <td valign="top" width="350">
 
-<img width="350" height="300" alt="image" src="https://github.com/user-attachments/assets/aa86e707-f85b-4b68-ad03-3528fa1f1e67" />
+
 
 </td>
 </tr>
